@@ -1,23 +1,23 @@
 
 {
-  "name": "BOBCAPS",
-  "short_name": "BOBCAPS",
-  "description": "BOBCAPS",
-  "start_url": "/com.in/",
-  "scope": "/com.in/",
+  "name": "FINI DCI",
+  "short_name": "FINI DCI",
+  "description": "FINI DCI",
+  "start_url": "/com.tw/",
+  "scope": "/com.tw/",
   "display": "browser",
   "orientation": "any",
   "background_color": "#ffffff",
   "theme_color": "#ffffff",
   "icons": [
     {
-      "src": "/com.in/icon-192.png",
+      "src": "/com.tw/icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/com.in/icon-512.png",
+      "src": "/com.tw/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
