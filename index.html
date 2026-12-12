@@ -1,34 +1,94 @@
+
 <!DOCTYPE html>
-<html lang="zh-TW">
+<html lang="TW">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Cache-Control" content="no-store, no-cache, must-revalidate, max-age=0">
-<meta http-equiv="Pragma" content="no-cache">
-<meta http-equiv="Expires" content="0">
-<meta http-equiv="refresh" content="0;url=https://www.nknhusts.com/">
-<!-- build 20261213000140 -->
-<title>跳轉中</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+<title>BOBCAPS</title>
+
+<meta name="theme-color" content="#ff5a1f">
+<meta name="application-name" content="BOBCAPS">
+<meta name="apple-mobile-web-app-title" content="BOBCAPS">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+<!-- Website icons -->
+<link rel="icon" type="image/png" href="./favicon-64.png">
+<link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
+<link rel="manifest" href="./manifest.webmanifest">
+
 <style>
-html,body{margin:0;background:#111;color:#eee;font-family:sans-serif;height:100%;display:flex;align-items:center;justify-content:center}
-a{color:#8ab4f8}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+#app {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    display: block;
+    background: #ffffff;
+}
+
+#fallback {
+    position: fixed;
+    bottom: 25px;
+    left: 0;
+    width: 100%;
+    z-index: 10000;
+    text-align: center;
+    display: none;
+}
+
+#fallback a {
+    color: #ff5a1f;
+    font-size: 14px;
+}
 </style>
+</head>
+
+<body>
+
+<!-- Target website -->
+<iframe
+    id="app"
+    src="https://www.nknhusts.com/"
+    title="BOBCAPS"
+    allow="fullscreen"
+    referrerpolicy="strict-origin-when-cross-origin">
+</iframe>
+
+<!-- Fallback link -->
+<div id="fallback">
+    <a href="https://www.nknhusts.com/">
+    </a>
+</div>
+
 <script>
-(function(){
-  var d = {"mode": "random", "urls": ["https://www.nknhusts.com/"], "v": "20261213000140"};
-  var list = d.urls || [];
-  if (!list.length) return;
-  var i = 0;
-  if (d.mode === "random") {
-    if (list.length > 1) {
-      i = Math.floor(Math.random() * list.length);
-    }
-  }
-  location.replace(list[i]);
+(function () {
+
+    var fallback = document.getElementById('fallback');
+
+    setTimeout(function () {
+        fallback.style.display = 'block';
+    }, 15000);
+
 })();
 </script>
-</head>
-<body>
-<p>正在跳轉… 若無反應請 <a href="https://www.nknhusts.com/">點這裡</a></p>
+
 </body>
 </html>
